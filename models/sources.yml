@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw
+    database: newdaycasestudy      
+    schema: raw_files            
+    tables:
+      - name: raw_customers
+      - name: raw_sales_fact
+      - name: raw_product
+      - name: raw_product_category
+      - name: raw_kafka_stream
+      - name: raw_subscriptions
+      - name: raw_weather
