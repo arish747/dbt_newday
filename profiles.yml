@@ -1,0 +1,12 @@
+my_bigquery_profile:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: newdaycasestudy
+      dataset: dbt_aakhtar
+      threads: 1
+      keyfile: /Users/dikshabehl/Downloads/newdaycasestudy-9350abedf5d2.json
+      location: EU
+      priority: interactive
